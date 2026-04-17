@@ -1,0 +1,336 @@
+2025-11-27 12:09:48,829 - INFO - No model found, training new model
+2025-11-27 12:09:49,471 - INFO - Model trained, accuracy=0.8929, samples=1999
+2025-11-27 12:09:49,471 - INFO - GoldBot Adjusted for High Spread Started
+2025-11-27 12:09:49,503 - INFO - Signal: SELL, Conf: 1.000, ATR: 9.93, Spread: 34.0
+2025-11-27 12:09:51,092 - INFO - SELL order placed (conf=1.00, lot=0.010)
+2025-11-27 12:09:51,092 - INFO - Entry: 4158.40, SL: 4178.26, TP: 4128.61
+2025-11-27 12:09:56,127 - INFO - Signal: SELL, Conf: 1.000, ATR: 9.93, Spread: 32.0
+2025-11-27 12:10:01,156 - INFO - Signal: SELL, Conf: 1.000, ATR: 9.93, Spread: 39.0
+2025-11-27 12:10:06,198 - INFO - Signal: SELL, Conf: 1.000, ATR: 9.93, Spread: 35.0
+2025-11-27 12:10:11,223 - INFO - Signal: SELL, Conf: 0.999, ATR: 9.93, Spread: 35.0
+2025-11-27 12:10:16,245 - INFO - Signal: SELL, Conf: 1.000, ATR: 9.93, Spread: 31.0
+2025-11-27 12:10:21,274 - INFO - Signal: SELL, Conf: 1.000, ATR: 9.93, Spread: 33.0
+2025-11-27 12:10:26,312 - INFO - Signal: SELL, Conf: 1.000, ATR: 9.93, Spread: 39.0
+2025-11-27 12:10:31,342 - INFO - Signal: SELL, Conf: 1.000, ATR: 9.93, Spread: 34.0
+2025-11-27 12:10:36,382 - INFO - Signal: SELL, Conf: 1.000, ATR: 9.93, Spread: 34.0
+2025-11-27 12:10:41,409 - INFO - Signal: SELL, Conf: 0.999, ATR: 9.93, Spread: 34.0
+2025-11-27 12:10:46,440 - INFO - Signal: SELL, Conf: 0.948, ATR: 9.93, Spread: 31.0
+2025-11-27 12:10:51,473 - INFO - Signal: SELL, Conf: 0.918, ATR: 9.93, Spread: 39.0
+2025-11-27 12:10:56,504 - INFO - Signal: SELL, Conf: 0.948, ATR: 9.93, Spread: 34.0
+2025-11-27 12:11:01,537 - INFO - Signal: SELL, Conf: 0.970, ATR: 9.93, Spread: 34.0
+2025-11-27 12:11:06,559 - INFO - Signal: SELL, Conf: 1.000, ATR: 9.93, Spread: 28.0
+2025-11-27 12:11:11,608 - INFO - Signal: SELL, Conf: 1.000, ATR: 9.93, Spread: 37.0
+2025-11-27 12:11:16,647 - INFO - Signal: SELL, Conf: 0.998, ATR: 9.93, Spread: 35.0
+2025-11-27 12:11:21,671 - INFO - Signal: SELL, Conf: 0.998, ATR: 9.93, Spread: 39.0
+2025-11-27 12:11:26,703 - INFO - Signal: SELL, Conf: 0.968, ATR: 9.93, Spread: 38.0
+2025-11-27 12:11:31,740 - INFO - Signal: SELL, Conf: 0.988, ATR: 10.15, Spread: 39.0
+2025-11-27 12:11:32,029 - INFO - Closed trade ticket=1300067590 profit=1.68
+2025-11-27 12:11:32,029 - INFO - Session: 1 trades, Total Profit: 1.68
+2025-11-27 12:11:37,066 - INFO - Signal: SELL, Conf: 0.984, ATR: 10.17, Spread: 39.0
+2025-11-27 12:11:42,094 - INFO - Signal: SELL, Conf: 0.998, ATR: 10.17, Spread: 39.0
+2025-11-27 12:11:47,127 - INFO - Signal: SELL, Conf: 0.998, ATR: 10.17, Spread: 36.0
+2025-11-27 12:11:52,169 - INFO - Signal: SELL, Conf: 0.998, ATR: 10.17, Spread: 33.0
+2025-11-27 12:11:57,207 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.17, Spread: 39.0
+2025-11-27 12:12:02,280 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.17, Spread: 39.0
+2025-11-27 12:12:03,847 - INFO - SELL order placed (conf=1.00, lot=0.010)
+2025-11-27 12:12:03,847 - INFO - Entry: 4157.40, SL: 4177.74, TP: 4126.89
+2025-11-27 12:12:08,893 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.17, Spread: 37.0
+2025-11-27 12:12:13,934 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.17, Spread: 39.0
+2025-11-27 12:12:18,967 - INFO - Signal: SELL, Conf: 0.988, ATR: 10.17, Spread: 39.0
+2025-11-27 12:12:24,008 - INFO - Signal: SELL, Conf: 0.998, ATR: 10.17, Spread: 39.0
+2025-11-27 12:12:29,043 - INFO - Signal: SELL, Conf: 0.998, ATR: 10.17, Spread: 39.0
+2025-11-27 12:12:34,073 - INFO - Signal: SELL, Conf: 0.982, ATR: 10.38, Spread: 39.0
+2025-11-27 12:12:39,103 - INFO - Signal: SELL, Conf: 0.906, ATR: 10.80, Spread: 39.0
+2025-11-27 12:12:44,129 - INFO - Signal: SELL, Conf: 0.982, ATR: 10.80, Spread: 39.0
+2025-11-27 12:12:49,153 - INFO - Signal: SELL, Conf: 0.982, ATR: 10.80, Spread: 39.0
+2025-11-27 12:12:54,181 - INFO - Signal: SELL, Conf: 0.969, ATR: 10.91, Spread: 39.0
+2025-11-27 12:12:59,224 - INFO - Signal: SELL, Conf: 0.969, ATR: 10.91, Spread: 39.0
+2025-11-27 12:13:04,272 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.32, Spread: 38.0
+2025-11-27 12:13:09,301 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.32, Spread: 39.0
+2025-11-27 12:13:14,327 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.41, Spread: 39.0
+2025-11-27 12:13:19,348 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.41, Spread: 39.0
+2025-11-27 12:13:24,378 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.41, Spread: 39.0
+2025-11-27 12:13:29,413 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.41, Spread: 35.0
+2025-11-27 12:13:29,694 - INFO - Closed trade ticket=1300074417 profit=1.52
+2025-11-27 12:13:29,694 - INFO - Session: 2 trades, Total Profit: 3.20
+2025-11-27 12:13:34,721 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.41, Spread: 35.0
+2025-11-27 12:13:39,754 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.41, Spread: 39.0
+2025-11-27 12:13:44,785 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.41, Spread: 39.0
+2025-11-27 12:13:49,810 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.41, Spread: 38.0
+2025-11-27 12:13:54,836 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.41, Spread: 35.0
+2025-11-27 12:13:59,857 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.54, Spread: 35.0
+2025-11-27 12:14:01,453 - INFO - SELL order placed (conf=1.00, lot=0.010)
+2025-11-27 12:14:01,453 - INFO - Entry: 4155.72, SL: 4176.80, TP: 4124.10
+2025-11-27 12:14:06,476 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.24, Spread: 35.0
+2025-11-27 12:14:11,517 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.24, Spread: 31.0
+2025-11-27 12:14:16,538 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.24, Spread: 38.0
+2025-11-27 12:14:21,567 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.24, Spread: 36.0
+2025-11-27 12:14:26,593 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.24, Spread: 39.0
+2025-11-27 12:14:31,623 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.24, Spread: 35.0
+2025-11-27 12:14:36,650 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.24, Spread: 35.0
+2025-11-27 12:14:41,680 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.24, Spread: 35.0
+2025-11-27 12:14:46,708 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.24, Spread: 39.0
+2025-11-27 12:14:51,732 - INFO - Signal: SELL, Conf: 0.821, ATR: 11.17, Spread: 39.0
+2025-11-27 12:14:56,757 - INFO - Signal: SELL, Conf: 0.801, ATR: 11.17, Spread: 31.0
+2025-11-27 12:15:01,792 - INFO - Signal: SELL, Conf: 0.991, ATR: 11.17, Spread: 39.0
+2025-11-27 12:15:06,815 - INFO - Signal: SELL, Conf: 0.831, ATR: 8.54, Spread: 39.0
+2025-11-27 12:15:11,839 - INFO - Signal: SELL, Conf: 0.787, ATR: 8.54, Spread: 39.0
+2025-11-27 12:15:16,862 - INFO - Signal: SELL, Conf: 0.759, ATR: 8.54, Spread: 39.0
+2025-11-27 12:15:21,893 - INFO - Signal: SELL, Conf: 0.996, ATR: 8.54, Spread: 31.0
+2025-11-27 12:15:26,922 - INFO - Signal: SELL, Conf: 0.975, ATR: 8.54, Spread: 29.0
+2025-11-27 12:15:31,956 - INFO - Signal: SELL, Conf: 0.996, ATR: 8.54, Spread: 29.0
+2025-11-27 12:15:36,999 - INFO - Signal: SELL, Conf: 0.996, ATR: 8.54, Spread: 31.0
+2025-11-27 12:15:42,024 - INFO - Signal: SELL, Conf: 0.984, ATR: 8.54, Spread: 36.0
+2025-11-27 12:15:47,071 - INFO - Signal: SELL, Conf: 0.984, ATR: 8.54, Spread: 35.0
+2025-11-27 12:15:52,121 - INFO - Signal: SELL, Conf: 0.941, ATR: 8.54, Spread: 31.0
+2025-11-27 12:15:57,164 - INFO - Signal: SELL, Conf: 0.996, ATR: 8.54, Spread: 29.0
+2025-11-27 12:16:02,183 - INFO - ATR too low: 6.95 (need 7.80) for spread 39.0
+2025-11-27 12:16:07,200 - INFO - ATR too low: 6.95 (need 7.80) for spread 39.0
+2025-11-27 12:16:12,231 - INFO - ATR too low: 6.95 (need 7.80) for spread 39.0
+2025-11-27 12:16:17,249 - INFO - ATR too low: 6.95 (need 7.80) for spread 39.0
+2025-11-27 12:16:22,262 - INFO - ATR too low: 6.95 (need 7.80) for spread 39.0
+2025-11-27 12:16:27,277 - INFO - ATR too low: 6.95 (need 7.60) for spread 38.0
+2025-11-27 12:16:32,308 - INFO - Signal: SELL, Conf: 0.918, ATR: 6.95, Spread: 27.0
+2025-11-27 12:16:37,340 - INFO - ATR too low: 6.95 (need 7.60) for spread 38.0
+2025-11-27 12:16:42,358 - INFO - ATR too low: 6.95 (need 7.80) for spread 39.0
+2025-11-27 12:19:52,444 - INFO - GoldBot Adjusted for High Spread Started
+2025-11-27 12:19:52,487 - INFO - Signal: SELL, Conf: 0.999, ATR: 10.70, Spread: 26.0
+2025-11-27 12:19:52,795 - INFO - Closed trade ticket=1300080426 profit=4.90
+2025-11-27 12:19:52,795 - INFO - Session: 1 trades, Total Profit: 4.90
+2025-11-27 12:19:57,829 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.70, Spread: 28.0
+2025-11-27 12:20:02,861 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.70, Spread: 38.0
+2025-11-27 12:20:07,889 - INFO - Signal: SELL, Conf: 0.999, ATR: 10.70, Spread: 28.0
+2025-11-27 12:20:12,911 - INFO - Signal: SELL, Conf: 1.000, ATR: 10.70, Spread: 39.0
+2025-11-27 12:20:17,946 - INFO - Signal: SELL, Conf: 0.990, ATR: 10.70, Spread: 38.0
+2025-11-27 12:20:22,971 - INFO - Signal: SELL, Conf: 0.999, ATR: 10.70, Spread: 39.0
+2025-11-27 12:20:24,867 - INFO - SELL order placed (conf=1.00, lot=0.010)
+2025-11-27 12:20:24,867 - INFO - Entry: 4151.22, SL: 4172.62, TP: 4119.12
+2025-11-27 12:20:29,898 - INFO - Signal: SELL, Conf: 0.999, ATR: 10.70, Spread: 32.0
+2025-11-27 12:20:34,919 - INFO - Signal: SELL, Conf: 0.969, ATR: 10.70, Spread: 39.0
+2025-11-27 12:20:39,956 - INFO - Signal: SELL, Conf: 0.989, ATR: 10.70, Spread: 30.0
+2025-11-27 12:20:44,989 - INFO - Signal: SELL, Conf: 0.999, ATR: 10.70, Spread: 32.0
+2025-11-27 12:20:50,020 - INFO - Signal: SELL, Conf: 0.999, ATR: 10.70, Spread: 23.0
+2025-11-27 12:20:55,050 - INFO - Signal: SELL, Conf: 0.999, ATR: 10.70, Spread: 28.0
+2025-11-27 12:21:00,083 - INFO - Signal: SELL, Conf: 0.999, ATR: 10.03, Spread: 34.0
+2025-11-27 12:21:05,108 - INFO - Signal: SELL, Conf: 0.969, ATR: 10.03, Spread: 39.0
+2025-11-27 12:21:10,131 - INFO - Signal: SELL, Conf: 0.998, ATR: 10.03, Spread: 33.0
+2025-11-27 12:21:15,186 - INFO - Signal: SELL, Conf: 0.998, ATR: 10.03, Spread: 29.0
+2025-11-27 12:21:20,225 - INFO - Signal: SELL, Conf: 0.999, ATR: 10.03, Spread: 29.0
+2025-11-27 12:21:25,277 - INFO - Signal: SELL, Conf: 0.999, ATR: 10.03, Spread: 23.0
+2025-11-27 12:21:30,350 - INFO - Signal: SELL, Conf: 0.999, ATR: 10.03, Spread: 35.0
+2025-11-27 12:21:35,385 - INFO - Signal: SELL, Conf: 0.998, ATR: 10.03, Spread: 27.0
+2025-11-27 12:21:40,415 - INFO - Signal: SELL, Conf: 0.988, ATR: 10.03, Spread: 39.0
+2025-11-27 12:21:45,450 - INFO - Signal: SELL, Conf: 0.978, ATR: 10.03, Spread: 29.0
+2025-11-27 12:21:50,476 - INFO - Signal: SELL, Conf: 0.979, ATR: 10.03, Spread: 39.0
+2025-11-27 12:21:55,496 - INFO - Signal: SELL, Conf: 0.978, ATR: 10.03, Spread: 39.0
+2025-11-27 12:22:00,527 - INFO - Signal: SELL, Conf: 0.969, ATR: 10.03, Spread: 37.0
+2025-11-27 12:22:05,570 - INFO - Signal: SELL, Conf: 0.994, ATR: 10.03, Spread: 38.0
+2025-11-27 12:22:10,599 - INFO - Signal: SELL, Conf: 0.989, ATR: 10.03, Spread: 39.0
+2025-11-27 12:22:15,645 - INFO - Signal: SELL, Conf: 0.999, ATR: 10.03, Spread: 39.0
+2025-11-27 12:22:20,671 - INFO - Signal: SELL, Conf: 0.989, ATR: 10.03, Spread: 35.0
+2025-11-27 12:22:25,691 - INFO - Signal: SELL, Conf: 0.989, ATR: 10.03, Spread: 29.0
+2025-11-27 12:22:30,721 - INFO - Signal: SELL, Conf: 0.960, ATR: 10.03, Spread: 39.0
+2025-11-27 12:22:35,766 - INFO - Signal: SELL, Conf: 0.960, ATR: 10.03, Spread: 38.0
+2025-11-27 12:22:40,813 - INFO - Signal: SELL, Conf: 0.960, ATR: 10.03, Spread: 25.0
+2025-11-27 12:22:45,844 - INFO - Signal: SELL, Conf: 0.960, ATR: 10.03, Spread: 38.0
+2025-11-27 12:22:50,875 - INFO - Signal: SELL, Conf: 0.960, ATR: 10.03, Spread: 31.0
+2025-11-27 12:22:55,897 - INFO - Signal: SELL, Conf: 0.940, ATR: 10.03, Spread: 39.0
+2025-11-27 12:23:00,938 - INFO - Signal: SELL, Conf: 0.999, ATR: 10.03, Spread: 37.0
+2025-11-27 12:23:05,979 - INFO - Signal: SELL, Conf: 0.999, ATR: 10.03, Spread: 37.0
+2025-11-27 12:23:11,035 - INFO - Signal: SELL, Conf: 0.999, ATR: 10.03, Spread: 39.0
+2025-11-27 12:23:16,079 - INFO - Signal: SELL, Conf: 0.999, ATR: 10.03, Spread: 39.0
+2025-11-27 12:23:21,102 - INFO - Signal: SELL, Conf: 0.999, ATR: 10.03, Spread: 39.0
+2025-11-27 12:23:26,124 - INFO - Signal: SELL, Conf: 0.999, ATR: 10.03, Spread: 39.0
+2025-11-27 12:23:31,153 - INFO - Signal: SELL, Conf: 0.999, ATR: 10.03, Spread: 38.0
+2025-11-27 12:23:36,191 - INFO - Signal: SELL, Conf: 0.999, ATR: 10.03, Spread: 33.0
+2025-11-27 12:23:41,216 - INFO - Signal: SELL, Conf: 0.939, ATR: 10.03, Spread: 37.0
+2025-11-27 12:23:41,513 - INFO - Closed trade ticket=1300106762 profit=1.59
+2025-11-27 12:23:41,513 - INFO - Session: 2 trades, Total Profit: 6.49
+2025-11-27 12:23:46,536 - INFO - Signal: SELL, Conf: 0.949, ATR: 10.03, Spread: 39.0
+2025-11-27 12:26:16,134 - INFO - GoldBot Adjusted for High Spread Started
+2025-11-27 12:26:16,169 - INFO - Signal: SELL, Conf: 0.882, ATR: 8.67, Spread: 39.0
+2025-11-27 12:26:17,744 - INFO - SELL order placed (conf=0.88, lot=0.010)
+2025-11-27 12:26:17,744 - INFO - Entry: 4150.64, SL: 4167.98, TP: 4124.63
+2025-11-27 12:26:22,775 - INFO - Signal: SELL, Conf: 0.902, ATR: 8.67, Spread: 39.0
+2025-11-27 12:26:27,817 - INFO - Signal: SELL, Conf: 0.884, ATR: 8.67, Spread: 29.0
+2025-11-27 12:26:32,847 - INFO - Signal: SELL, Conf: 0.892, ATR: 8.67, Spread: 35.0
+2025-11-27 12:26:37,873 - INFO - Signal: SELL, Conf: 0.892, ATR: 8.67, Spread: 36.0
+2025-11-27 12:26:42,913 - INFO - Signal: SELL, Conf: 0.884, ATR: 8.67, Spread: 39.0
+2025-11-27 12:26:47,946 - INFO - Signal: SELL, Conf: 0.859, ATR: 8.67, Spread: 39.0
+2025-11-27 12:26:52,983 - INFO - Signal: SELL, Conf: 0.839, ATR: 8.67, Spread: 32.0
+2025-11-27 12:26:58,011 - INFO - Signal: SELL, Conf: 0.839, ATR: 8.67, Spread: 32.0
+2025-11-27 12:27:03,050 - INFO - Signal: SELL, Conf: 0.822, ATR: 8.67, Spread: 39.0
+2025-11-27 12:27:08,071 - INFO - Signal: SELL, Conf: 0.822, ATR: 8.67, Spread: 36.0
+2025-11-27 12:27:13,103 - INFO - Signal: SELL, Conf: 0.822, ATR: 8.67, Spread: 34.0
+2025-11-27 12:27:18,132 - INFO - Signal: SELL, Conf: 0.872, ATR: 8.67, Spread: 39.0
+2025-11-27 12:27:23,154 - INFO - Signal: SELL, Conf: 0.824, ATR: 8.67, Spread: 23.0
+2025-11-27 12:27:28,177 - INFO - Signal: SELL, Conf: 0.834, ATR: 8.67, Spread: 24.0
+2025-11-27 12:27:33,213 - INFO - Signal: SELL, Conf: 0.824, ATR: 8.67, Spread: 23.0
+2025-11-27 12:27:38,242 - INFO - Signal: SELL, Conf: 0.824, ATR: 8.67, Spread: 26.0
+2025-11-27 12:27:43,279 - INFO - Signal: SELL, Conf: 0.818, ATR: 8.67, Spread: 33.0
+2025-11-27 12:45:46,992 - INFO - GoldBot Adjusted for High Spread Started
+2025-11-27 12:45:47,007 - INFO - ATR too low: 4.63 (need 6.80) for spread 34.0
+2025-11-27 12:45:52,024 - INFO - ATR too low: 4.63 (need 7.80) for spread 39.0
+2025-11-27 12:45:57,039 - INFO - ATR too low: 4.63 (need 7.80) for spread 39.0
+2025-11-27 12:46:02,053 - INFO - ATR too low: 4.63 (need 6.80) for spread 34.0
+2025-11-27 12:46:07,066 - INFO - ATR too low: 4.63 (need 7.80) for spread 39.0
+2025-11-27 12:46:12,075 - INFO - ATR too low: 4.63 (need 6.60) for spread 33.0
+2025-11-27 12:46:17,103 - INFO - Signal: SELL, Conf: 0.895, ATR: 4.63, Spread: 23.0
+2025-11-27 12:46:18,662 - INFO - SELL order placed (conf=0.90, lot=0.010)
+2025-11-27 12:46:18,663 - INFO - Entry: 4155.67, SL: 4164.93, TP: 4141.78
+2025-11-27 12:46:23,675 - INFO - ATR too low: 4.63 (need 7.80) for spread 39.0
+2025-11-27 12:46:28,699 - INFO - ATR too low: 4.63 (need 7.80) for spread 39.0
+2025-11-27 12:46:33,709 - INFO - ATR too low: 4.63 (need 7.80) for spread 39.0
+2025-11-27 12:46:38,728 - INFO - ATR too low: 4.63 (need 7.80) for spread 39.0
+2025-11-27 12:46:43,734 - INFO - ATR too low: 4.63 (need 7.40) for spread 37.0
+2025-11-27 12:46:48,764 - INFO - Signal: SELL, Conf: 0.900, ATR: 4.63, Spread: 23.0
+2025-11-27 12:46:53,842 - INFO - Signal: SELL, Conf: 0.890, ATR: 4.63, Spread: 23.0
+2025-11-27 12:46:58,872 - INFO - Signal: SELL, Conf: 0.871, ATR: 4.63, Spread: 23.0
+2025-11-27 12:47:03,882 - INFO - ATR too low: 4.51 (need 4.60) for spread 23.0
+2025-11-27 12:47:08,902 - INFO - ATR too low: 4.51 (need 7.40) for spread 37.0
+2025-11-27 12:47:13,910 - INFO - ATR too low: 4.51 (need 7.80) for spread 39.0
+2025-11-27 12:47:18,923 - INFO - ATR too low: 4.51 (need 7.80) for spread 39.0
+2025-11-27 12:47:23,951 - INFO - ATR too low: 4.51 (need 7.80) for spread 39.0
+2025-11-27 12:47:28,961 - INFO - ATR too low: 4.51 (need 5.00) for spread 25.0
+2025-11-27 12:47:33,970 - INFO - ATR too low: 4.51 (need 7.00) for spread 35.0
+2025-11-27 12:47:38,986 - INFO - ATR too low: 4.51 (need 7.80) for spread 39.0
+2025-11-27 12:47:43,999 - INFO - ATR too low: 4.51 (need 7.80) for spread 39.0
+2025-11-27 12:47:49,016 - INFO - ATR too low: 4.51 (need 7.80) for spread 39.0
+2025-11-27 12:47:54,023 - INFO - ATR too low: 4.51 (need 7.20) for spread 36.0
+2025-11-27 12:47:59,037 - INFO - ATR too low: 4.51 (need 7.80) for spread 39.0
+2025-11-27 12:48:04,043 - INFO - ATR too low: 4.43 (need 4.60) for spread 23.0
+2025-11-27 12:48:09,059 - INFO - ATR too low: 4.43 (need 7.80) for spread 39.0
+2025-11-27 12:48:14,067 - INFO - ATR too low: 4.43 (need 7.80) for spread 39.0
+2025-11-27 12:48:19,082 - INFO - ATR too low: 4.43 (need 7.00) for spread 35.0
+2025-11-27 12:48:24,091 - INFO - ATR too low: 4.65 (need 7.80) for spread 39.0
+2025-11-27 12:48:29,105 - INFO - ATR too low: 4.65 (need 7.00) for spread 35.0
+2025-11-27 12:48:34,117 - INFO - ATR too low: 4.65 (need 7.80) for spread 39.0
+2025-11-27 12:48:39,130 - INFO - ATR too low: 4.65 (need 7.80) for spread 39.0
+2025-11-27 12:48:44,145 - INFO - ATR too low: 4.65 (need 7.80) for spread 39.0
+2025-11-27 12:48:49,171 - INFO - ATR too low: 4.65 (need 7.80) for spread 39.0
+2025-11-27 12:48:54,209 - INFO - ATR too low: 4.65 (need 7.40) for spread 37.0
+2025-11-27 12:48:59,220 - INFO - ATR too low: 4.65 (need 7.80) for spread 39.0
+2025-11-27 12:49:04,253 - INFO - Signal: SELL, Conf: 0.772, ATR: 4.65, Spread: 23.0
+2025-11-27 12:49:09,260 - INFO - ATR too low: 4.65 (need 7.80) for spread 39.0
+2025-11-27 12:49:14,276 - INFO - ATR too low: 4.65 (need 7.80) for spread 39.0
+2025-11-27 12:49:19,293 - INFO - ATR too low: 4.65 (need 7.80) for spread 39.0
+2025-11-27 12:49:57,580 - INFO - GoldBot Adjusted for High Spread Started
+2025-11-27 12:49:57,614 - INFO - Signal: SELL, Conf: 0.847, ATR: 18.77, Spread: 35.0
+2025-11-27 12:49:59,171 - INFO - SELL order placed (conf=0.85, lot=0.010)
+2025-11-27 12:49:59,171 - INFO - Entry: 4156.46, SL: 4194.00, TP: 4100.15
+2025-11-27 12:50:04,202 - INFO - Signal: SELL, Conf: 0.847, ATR: 18.77, Spread: 35.0
+2025-11-27 12:50:09,231 - INFO - Signal: SELL, Conf: 0.847, ATR: 18.77, Spread: 39.0
+2025-11-27 12:50:14,257 - INFO - Signal: SELL, Conf: 0.852, ATR: 18.77, Spread: 35.0
+2025-11-27 12:50:19,283 - INFO - Signal: SELL, Conf: 0.852, ATR: 18.77, Spread: 39.0
+2025-11-27 12:50:24,330 - INFO - Signal: SELL, Conf: 0.857, ATR: 18.77, Spread: 36.0
+2025-11-27 12:50:29,360 - INFO - Signal: SELL, Conf: 0.855, ATR: 18.77, Spread: 34.0
+2025-11-27 12:50:34,385 - INFO - Signal: SELL, Conf: 0.855, ATR: 18.77, Spread: 39.0
+2025-11-27 12:50:39,406 - INFO - Signal: SELL, Conf: 0.847, ATR: 18.77, Spread: 39.0
+2025-11-27 12:50:44,433 - INFO - Signal: SELL, Conf: 0.857, ATR: 18.77, Spread: 39.0
+2025-11-27 12:50:49,469 - INFO - Signal: SELL, Conf: 0.847, ATR: 18.77, Spread: 39.0
+2025-11-27 12:50:54,516 - INFO - Signal: SELL, Conf: 0.847, ATR: 18.77, Spread: 39.0
+2025-11-27 12:50:59,542 - INFO - Signal: SELL, Conf: 0.852, ATR: 18.77, Spread: 39.0
+2025-11-27 12:51:04,570 - INFO - Signal: SELL, Conf: 0.852, ATR: 18.77, Spread: 23.0
+2025-11-27 12:51:09,596 - INFO - Signal: SELL, Conf: 0.852, ATR: 18.77, Spread: 39.0
+2025-11-27 12:51:14,621 - INFO - Signal: SELL, Conf: 0.847, ATR: 18.77, Spread: 39.0
+2025-11-27 12:51:19,651 - INFO - Signal: SELL, Conf: 0.847, ATR: 18.77, Spread: 39.0
+2025-11-27 12:51:24,689 - INFO - Signal: SELL, Conf: 0.847, ATR: 18.77, Spread: 39.0
+2025-11-27 12:51:29,721 - INFO - Signal: SELL, Conf: 0.847, ATR: 18.77, Spread: 39.0
+2025-11-27 12:51:34,759 - INFO - Signal: SELL, Conf: 0.857, ATR: 18.77, Spread: 39.0
+2025-11-27 12:51:39,790 - INFO - Signal: SELL, Conf: 0.857, ATR: 18.77, Spread: 39.0
+2025-11-27 12:51:44,818 - INFO - Signal: SELL, Conf: 0.857, ATR: 18.77, Spread: 23.0
+2025-11-27 12:51:49,840 - INFO - Signal: SELL, Conf: 0.857, ATR: 18.77, Spread: 38.0
+2025-11-27 12:51:54,875 - INFO - Signal: SELL, Conf: 0.847, ATR: 18.77, Spread: 23.0
+2025-11-27 12:51:59,905 - INFO - Signal: SELL, Conf: 0.853, ATR: 18.77, Spread: 39.0
+2025-11-27 12:52:04,927 - INFO - Signal: SELL, Conf: 0.831, ATR: 18.77, Spread: 39.0
+2025-11-27 12:52:09,956 - INFO - Signal: SELL, Conf: 0.841, ATR: 18.77, Spread: 39.0
+2025-11-27 12:52:14,994 - INFO - Signal: SELL, Conf: 0.832, ATR: 18.77, Spread: 34.0
+2025-11-27 12:52:20,023 - INFO - Signal: SELL, Conf: 0.833, ATR: 18.77, Spread: 39.0
+2025-11-27 12:52:25,047 - INFO - Signal: SELL, Conf: 0.832, ATR: 18.77, Spread: 39.0
+2025-11-27 12:52:30,078 - INFO - Signal: SELL, Conf: 0.851, ATR: 18.77, Spread: 39.0
+2025-11-27 12:52:35,102 - INFO - Signal: SELL, Conf: 0.832, ATR: 18.77, Spread: 39.0
+2025-11-27 12:52:40,140 - INFO - Signal: SELL, Conf: 0.819, ATR: 18.77, Spread: 39.0
+2025-11-27 12:52:45,164 - INFO - Signal: SELL, Conf: 0.790, ATR: 18.77, Spread: 39.0
+2025-11-27 12:52:50,195 - INFO - Signal: SELL, Conf: 0.780, ATR: 18.77, Spread: 39.0
+2025-11-27 12:52:55,219 - INFO - Signal: SELL, Conf: 0.790, ATR: 18.77, Spread: 35.0
+2025-11-27 12:53:00,246 - INFO - Signal: SELL, Conf: 0.818, ATR: 18.77, Spread: 39.0
+2025-11-27 12:53:05,280 - INFO - Signal: SELL, Conf: 0.822, ATR: 18.77, Spread: 39.0
+2025-11-27 12:53:10,309 - INFO - Signal: SELL, Conf: 0.821, ATR: 18.77, Spread: 34.0
+2025-11-27 12:53:15,340 - INFO - Signal: SELL, Conf: 0.790, ATR: 18.77, Spread: 36.0
+2025-11-27 12:53:20,372 - INFO - Signal: SELL, Conf: 0.819, ATR: 18.77, Spread: 39.0
+2025-11-27 12:53:25,415 - INFO - Signal: SELL, Conf: 0.822, ATR: 18.77, Spread: 39.0
+2025-11-27 12:53:30,443 - INFO - Signal: SELL, Conf: 0.851, ATR: 18.77, Spread: 39.0
+2025-11-27 12:53:35,466 - INFO - Signal: SELL, Conf: 0.851, ATR: 18.77, Spread: 39.0
+2025-11-27 12:53:40,497 - INFO - Signal: SELL, Conf: 0.851, ATR: 18.77, Spread: 39.0
+2025-11-27 12:53:45,525 - INFO - Signal: SELL, Conf: 0.832, ATR: 18.77, Spread: 39.0
+2025-11-27 12:53:50,558 - INFO - Signal: SELL, Conf: 0.812, ATR: 18.77, Spread: 35.0
+2025-11-27 12:53:55,587 - INFO - Signal: SELL, Conf: 0.832, ATR: 18.77, Spread: 35.0
+2025-11-27 12:54:00,611 - INFO - Signal: SELL, Conf: 0.851, ATR: 18.77, Spread: 35.0
+2025-11-27 12:54:05,640 - INFO - Signal: SELL, Conf: 0.821, ATR: 18.77, Spread: 33.0
+2025-11-27 12:54:10,705 - INFO - Signal: SELL, Conf: 0.818, ATR: 18.77, Spread: 39.0
+2025-11-27 12:54:15,741 - INFO - Signal: SELL, Conf: 0.819, ATR: 18.77, Spread: 37.0
+2025-11-27 12:54:20,764 - INFO - Signal: SELL, Conf: 0.821, ATR: 18.77, Spread: 35.0
+2025-11-27 12:54:25,810 - INFO - Signal: SELL, Conf: 0.822, ATR: 18.77, Spread: 39.0
+2025-11-27 12:54:30,837 - INFO - Signal: SELL, Conf: 0.812, ATR: 18.77, Spread: 37.0
+2025-11-27 12:54:35,859 - INFO - Signal: SELL, Conf: 0.851, ATR: 18.77, Spread: 37.0
+2025-11-27 12:54:40,884 - INFO - Signal: SELL, Conf: 0.851, ATR: 18.77, Spread: 32.0
+2025-11-27 12:54:45,914 - INFO - Signal: SELL, Conf: 0.791, ATR: 18.77, Spread: 39.0
+2025-11-27 12:54:50,934 - INFO - Signal: SELL, Conf: 0.841, ATR: 18.77, Spread: 34.0
+2025-11-27 12:54:55,956 - INFO - Signal: SELL, Conf: 0.851, ATR: 18.77, Spread: 38.0
+2025-11-27 12:55:00,993 - INFO - Signal: SELL, Conf: 0.790, ATR: 18.77, Spread: 39.0
+2025-11-27 12:55:06,023 - INFO - Signal: SELL, Conf: 0.818, ATR: 18.77, Spread: 35.0
+2025-11-27 12:55:11,087 - INFO - Signal: SELL, Conf: 0.818, ATR: 18.77, Spread: 35.0
+2025-11-27 12:55:16,112 - INFO - Signal: SELL, Conf: 0.821, ATR: 18.77, Spread: 39.0
+2025-11-27 12:55:21,176 - INFO - Signal: SELL, Conf: 0.851, ATR: 18.77, Spread: 39.0
+2025-11-27 12:55:26,204 - INFO - Signal: SELL, Conf: 0.851, ATR: 18.77, Spread: 39.0
+2025-11-27 12:55:31,235 - INFO - Signal: SELL, Conf: 0.812, ATR: 18.77, Spread: 39.0
+2025-11-27 12:55:36,281 - INFO - Signal: SELL, Conf: 0.853, ATR: 18.77, Spread: 39.0
+2025-11-27 12:55:41,310 - INFO - Signal: SELL, Conf: 0.853, ATR: 18.77, Spread: 39.0
+2025-11-27 12:55:46,343 - INFO - Signal: SELL, Conf: 0.853, ATR: 18.77, Spread: 39.0
+2025-11-27 12:55:51,374 - INFO - Signal: SELL, Conf: 0.853, ATR: 18.77, Spread: 39.0
+2025-11-27 12:55:56,411 - INFO - Signal: SELL, Conf: 0.822, ATR: 18.77, Spread: 39.0
+2025-11-27 12:56:01,443 - INFO - Signal: SELL, Conf: 0.812, ATR: 18.77, Spread: 37.0
+2025-11-27 12:56:06,463 - INFO - Signal: SELL, Conf: 0.812, ATR: 18.77, Spread: 33.0
+2025-11-27 12:56:11,488 - INFO - Signal: SELL, Conf: 0.821, ATR: 18.77, Spread: 39.0
+2025-11-27 12:56:16,513 - INFO - Signal: SELL, Conf: 0.812, ATR: 18.77, Spread: 39.0
+2025-11-27 12:56:21,560 - INFO - Signal: SELL, Conf: 0.853, ATR: 18.77, Spread: 39.0
+2025-11-27 12:56:26,591 - INFO - Signal: SELL, Conf: 0.822, ATR: 18.77, Spread: 39.0
+2025-11-27 12:56:31,622 - INFO - Signal: SELL, Conf: 0.841, ATR: 18.77, Spread: 39.0
+2025-11-27 12:56:36,649 - INFO - Signal: SELL, Conf: 0.750, ATR: 18.77, Spread: 24.0
+2025-11-27 12:56:41,682 - INFO - Signal: SELL, Conf: 0.790, ATR: 18.77, Spread: 31.0
+2025-11-27 12:56:46,739 - INFO - Signal: SELL, Conf: 0.812, ATR: 18.77, Spread: 36.0
+2025-11-27 12:56:51,763 - INFO - Signal: SELL, Conf: 0.821, ATR: 18.77, Spread: 35.0
+2025-11-27 12:56:56,786 - INFO - Signal: SELL, Conf: 0.819, ATR: 18.77, Spread: 32.0
+2025-11-27 12:57:01,850 - INFO - Signal: SELL, Conf: 0.819, ATR: 18.77, Spread: 33.0
+2025-11-27 12:57:06,883 - INFO - Signal: SELL, Conf: 0.822, ATR: 18.77, Spread: 30.0
+2025-11-27 12:57:11,909 - INFO - Signal: SELL, Conf: 0.780, ATR: 18.77, Spread: 33.0
+2025-11-27 12:57:16,936 - INFO - Signal: SELL, Conf: 0.750, ATR: 18.77, Spread: 25.0
+2025-11-27 12:57:21,976 - INFO - Signal: SELL, Conf: 0.750, ATR: 18.77, Spread: 26.0
+2025-11-27 12:57:26,997 - INFO - Signal: SELL, Conf: 0.763, ATR: 18.77, Spread: 35.0
+2025-11-27 12:57:32,018 - INFO - Signal: SELL, Conf: 0.785, ATR: 18.77, Spread: 35.0
+2025-11-27 12:57:37,044 - INFO - Signal: SELL, Conf: 0.763, ATR: 18.77, Spread: 32.0
+2025-11-27 12:57:42,064 - INFO - Signal: SELL, Conf: 0.822, ATR: 18.77, Spread: 39.0
+2025-11-27 12:57:47,113 - INFO - Signal: SELL, Conf: 0.822, ATR: 18.77, Spread: 39.0
+2025-11-27 12:57:52,141 - INFO - Signal: SELL, Conf: 0.822, ATR: 18.77, Spread: 37.0
+2025-11-27 12:57:57,166 - INFO - Signal: SELL, Conf: 0.822, ATR: 18.77, Spread: 27.0
+2025-11-27 12:58:02,190 - INFO - Signal: SELL, Conf: 0.822, ATR: 18.77, Spread: 33.0
+2025-11-27 12:58:07,214 - INFO - Signal: SELL, Conf: 0.822, ATR: 18.77, Spread: 31.0
+2025-11-27 12:58:08,900 - INFO - SELL order placed (conf=0.82, lot=0.010)
+2025-11-27 12:58:08,900 - INFO - Entry: 4160.39, SL: 4197.93, TP: 4104.08
+2025-11-27 12:58:13,927 - INFO - Signal: SELL, Conf: 0.785, ATR: 18.77, Spread: 33.0
+2025-11-27 12:58:15,507 - INFO - SELL order placed (conf=0.78, lot=0.010)
+2025-11-27 12:58:15,508 - INFO - Entry: 4159.94, SL: 4197.48, TP: 4103.63
+2025-11-27 12:58:20,535 - INFO - Signal: SELL, Conf: 0.822, ATR: 18.77, Spread: 35.0
+2025-11-27 12:58:22,110 - INFO - SELL order placed (conf=0.82, lot=0.010)
+2025-11-27 12:58:22,110 - INFO - Entry: 4160.13, SL: 4197.67, TP: 4103.82
+2025-11-27 12:58:27,133 - INFO - Signal: SELL, Conf: 0.822, ATR: 18.77, Spread: 39.0
+2025-11-27 12:58:28,724 - INFO - SELL order placed (conf=0.82, lot=0.010)
+2025-11-27 12:58:28,724 - INFO - Entry: 4160.38, SL: 4197.92, TP: 4104.07
+2025-11-27 12:58:33,748 - INFO - Signal: SELL, Conf: 0.822, ATR: 18.77, Spread: 39.0
+2025-11-27 12:58:38,770 - INFO - Signal: SELL, Conf: 0.822, ATR: 18.77, Spread: 35.0
+2025-11-27 12:58:43,789 - INFO - Signal: SELL, Conf: 0.822, ATR: 18.77, Spread: 37.0
+2025-11-27 12:58:48,810 - INFO - Signal: SELL, Conf: 0.822, ATR: 18.77, Spread: 35.0
+2025-11-27 12:58:53,832 - INFO - Signal: SELL, Conf: 0.822, ATR: 18.77, Spread: 37.0
+2025-11-27 12:58:55,431 - INFO - SELL order placed (conf=0.82, lot=0.010)
+2025-11-27 12:58:55,431 - INFO - Entry: 4160.30, SL: 4197.84, TP: 4103.99
+2025-11-27 12:59:00,457 - INFO - Signal: SELL, Conf: 0.822, ATR: 18.77, Spread: 39.0

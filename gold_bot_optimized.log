@@ -1,0 +1,97 @@
+2025-11-27 12:30:18,386 - INFO - No model found, training new model
+2025-11-27 12:30:18,409 - INFO - Class distribution: {0: 670, 1: 130}
+2025-11-27 12:30:18,615 - INFO - Model trained - Train accuracy: 0.9250, Test accuracy: 0.7750
+2025-11-27 12:30:18,624 - INFO - Feature importance: {'returns': 0.2441, 'atr': 0.2714, 'macd': 0.2146, 'rsi': 0.2699}
+2025-11-27 12:30:18,672 - INFO - GoldBot Optimized Version Started - Better Spread Handling
+2025-11-27 12:30:18,701 - INFO - Signal: SELL, Conf: 0.600, ATR: 2.33, Spread: 32.0
+2025-11-27 12:30:20,701 - INFO - Spread too wide: 39.0 pips (consecutive: 1)
+2025-11-27 12:30:26,703 - INFO - Spread too wide: 37.0 pips (consecutive: 2)
+2025-11-27 12:30:32,705 - INFO - Spread too wide: 39.0 pips (consecutive: 3)
+2025-11-27 12:30:38,706 - INFO - Spread too wide: 39.0 pips (consecutive: 4)
+2025-11-27 12:30:44,727 - INFO - Signal: SELL, Conf: 0.614, ATR: 2.39, Spread: 28.0
+2025-11-27 12:30:46,728 - INFO - Spread too wide: 39.0 pips (consecutive: 1)
+2025-11-27 12:30:52,730 - INFO - Spread too wide: 39.0 pips (consecutive: 2)
+2025-11-27 12:30:58,731 - INFO - Spread too wide: 39.0 pips (consecutive: 3)
+2025-11-27 12:31:04,732 - INFO - Spread too wide: 39.0 pips (consecutive: 4)
+2025-11-27 12:31:10,732 - INFO - Spread too wide: 39.0 pips (consecutive: 5)
+2025-11-27 12:31:16,739 - INFO - Spread too wide: 39.0 pips (consecutive: 6)
+2025-11-27 12:31:22,742 - INFO - Spread too wide: 39.0 pips (consecutive: 7)
+2025-11-27 12:31:28,744 - INFO - Spread too wide: 39.0 pips (consecutive: 8)
+2025-11-27 12:31:34,745 - INFO - Spread too wide: 39.0 pips (consecutive: 9)
+2025-11-27 12:31:40,746 - INFO - Spread too wide: 39.0 pips (consecutive: 10)
+2025-11-27 12:31:46,749 - INFO - Spread too wide: 39.0 pips (consecutive: 11)
+2025-11-27 12:31:46,749 - INFO - Consistently high spreads, waiting 30 seconds...
+2025-11-27 12:32:22,753 - INFO - Spread too wide: 35.0 pips (consecutive: 1)
+2025-11-27 12:32:28,755 - INFO - Spread too wide: 39.0 pips (consecutive: 2)
+2025-11-27 12:32:34,755 - INFO - Spread too wide: 39.0 pips (consecutive: 3)
+2025-11-27 12:32:40,760 - INFO - Spread too wide: 39.0 pips (consecutive: 4)
+2025-11-27 12:32:46,762 - INFO - Spread too wide: 39.0 pips (consecutive: 5)
+2025-11-27 12:32:52,788 - INFO - Signal: SELL, Conf: 0.726, ATR: 2.03, Spread: 34.0
+2025-11-27 12:32:54,351 - INFO - SELL order placed (conf=0.73, spread=34.0)
+2025-11-27 12:32:54,351 - INFO - Entry: 4154.57, SL: 4157.01, TP: 4150.91
+2025-11-27 12:32:56,357 - INFO - Spread too wide: 38.0 pips (consecutive: 1)
+2025-11-27 12:33:02,360 - INFO - Spread too wide: 39.0 pips (consecutive: 2)
+2025-11-27 12:33:08,362 - INFO - Spread too wide: 39.0 pips (consecutive: 3)
+2025-11-27 12:33:14,364 - INFO - Spread too wide: 39.0 pips (consecutive: 4)
+2025-11-27 12:33:20,366 - INFO - Spread too wide: 39.0 pips (consecutive: 5)
+2025-11-27 12:33:26,366 - INFO - Spread too wide: 39.0 pips (consecutive: 6)
+2025-11-27 12:33:32,369 - INFO - Spread too wide: 39.0 pips (consecutive: 7)
+2025-11-27 12:33:38,375 - INFO - Spread too wide: 38.0 pips (consecutive: 8)
+2025-11-27 12:33:44,377 - INFO - Spread too wide: 39.0 pips (consecutive: 9)
+2025-11-27 12:33:50,379 - INFO - Spread too wide: 39.0 pips (consecutive: 10)
+2025-11-27 12:33:56,383 - INFO - Spread too wide: 39.0 pips (consecutive: 11)
+2025-11-27 12:33:56,383 - INFO - Consistently high spreads, waiting 30 seconds...
+2025-11-27 12:34:32,387 - INFO - Spread too wide: 36.0 pips (consecutive: 1)
+2025-11-27 12:34:38,429 - INFO - Signal: SELL, Conf: 0.739, ATR: 1.89, Spread: 35.0
+2025-11-27 12:34:40,459 - INFO - Signal: SELL, Conf: 0.739, ATR: 1.89, Spread: 35.0
+2025-11-27 12:34:42,464 - INFO - Spread too wide: 39.0 pips (consecutive: 1)
+2025-11-27 12:34:48,465 - INFO - Spread too wide: 39.0 pips (consecutive: 2)
+2025-11-27 12:34:54,467 - INFO - Spread too wide: 36.0 pips (consecutive: 3)
+2025-11-27 12:35:00,492 - INFO - Signal: SELL, Conf: 0.669, ATR: 1.79, Spread: 23.0
+2025-11-27 12:35:02,493 - INFO - Spread too wide: 39.0 pips (consecutive: 1)
+2025-11-27 12:35:08,495 - INFO - Spread too wide: 39.0 pips (consecutive: 2)
+2025-11-27 12:35:14,518 - INFO - Signal: SELL, Conf: 0.754, ATR: 1.83, Spread: 33.0
+2025-11-27 12:35:16,521 - INFO - Spread too wide: 39.0 pips (consecutive: 1)
+2025-11-27 12:35:22,522 - INFO - Spread too wide: 35.0 pips (consecutive: 2)
+2025-11-27 12:35:28,526 - INFO - Spread too wide: 38.0 pips (consecutive: 3)
+2025-11-27 12:35:34,528 - INFO - Spread too wide: 39.0 pips (consecutive: 4)
+2025-11-27 12:35:40,528 - INFO - Spread too wide: 39.0 pips (consecutive: 5)
+2025-11-27 12:35:46,530 - INFO - Spread too wide: 35.0 pips (consecutive: 6)
+2025-11-27 12:35:52,533 - INFO - Spread too wide: 39.0 pips (consecutive: 7)
+2025-11-27 12:35:58,535 - INFO - Spread too wide: 39.0 pips (consecutive: 8)
+2025-11-27 12:36:04,537 - INFO - Spread too wide: 39.0 pips (consecutive: 9)
+2025-11-27 12:36:10,539 - INFO - Spread too wide: 39.0 pips (consecutive: 10)
+2025-11-27 12:36:16,541 - INFO - Spread too wide: 39.0 pips (consecutive: 11)
+2025-11-27 12:36:16,541 - INFO - Consistently high spreads, waiting 30 seconds...
+2025-11-27 12:36:52,543 - INFO - Spread too wide: 37.0 pips (consecutive: 1)
+2025-11-27 12:36:58,545 - INFO - Spread too wide: 39.0 pips (consecutive: 2)
+2025-11-27 12:37:04,545 - INFO - Spread too wide: 39.0 pips (consecutive: 3)
+2025-11-27 12:37:10,548 - INFO - Spread too wide: 35.0 pips (consecutive: 4)
+2025-11-27 12:37:16,595 - INFO - Signal: SELL, Conf: 0.535, ATR: 1.60, Spread: 34.0
+2025-11-27 12:37:18,614 - INFO - Signal: SELL, Conf: 0.535, ATR: 1.60, Spread: 34.0
+2025-11-27 12:37:20,616 - INFO - Spread too wide: 39.0 pips (consecutive: 1)
+2025-11-27 12:37:26,617 - INFO - Spread too wide: 39.0 pips (consecutive: 2)
+2025-11-27 12:37:32,618 - INFO - Spread too wide: 39.0 pips (consecutive: 3)
+2025-11-27 12:37:38,619 - INFO - Spread too wide: 39.0 pips (consecutive: 4)
+2025-11-27 12:37:44,621 - INFO - Spread too wide: 39.0 pips (consecutive: 5)
+2025-11-27 12:37:50,641 - INFO - Signal: SELL, Conf: 0.578, ATR: 1.62, Spread: 35.0
+2025-11-27 12:37:52,661 - INFO - Signal: SELL, Conf: 0.578, ATR: 1.62, Spread: 33.0
+2025-11-27 12:37:54,663 - INFO - Spread too wide: 39.0 pips (consecutive: 1)
+2025-11-27 12:38:00,663 - INFO - Spread too wide: 39.0 pips (consecutive: 2)
+2025-11-27 12:38:06,664 - INFO - Spread too wide: 38.0 pips (consecutive: 3)
+2025-11-27 12:38:12,668 - INFO - Spread too wide: 39.0 pips (consecutive: 4)
+2025-11-27 12:38:18,670 - INFO - Spread too wide: 39.0 pips (consecutive: 5)
+2025-11-27 12:38:24,671 - INFO - Spread too wide: 39.0 pips (consecutive: 6)
+2025-11-27 12:38:30,672 - INFO - Spread too wide: 39.0 pips (consecutive: 7)
+2025-11-27 12:38:36,673 - INFO - Spread too wide: 39.0 pips (consecutive: 8)
+2025-11-27 12:38:42,675 - INFO - Spread too wide: 39.0 pips (consecutive: 9)
+2025-11-27 12:38:48,676 - INFO - Spread too wide: 39.0 pips (consecutive: 10)
+2025-11-27 12:38:54,677 - INFO - Spread too wide: 39.0 pips (consecutive: 11)
+2025-11-27 12:38:54,677 - INFO - Consistently high spreads, waiting 30 seconds...
+2025-11-27 12:39:30,681 - INFO - Spread too wide: 35.0 pips (consecutive: 1)
+2025-11-27 12:39:36,681 - INFO - Spread too wide: 36.0 pips (consecutive: 2)
+2025-11-27 12:39:42,683 - INFO - Spread too wide: 39.0 pips (consecutive: 3)
+2025-11-27 12:39:48,683 - INFO - Spread too wide: 39.0 pips (consecutive: 4)
+2025-11-27 12:39:54,684 - INFO - Spread too wide: 37.0 pips (consecutive: 5)
+2025-11-27 12:40:00,686 - INFO - Spread too wide: 39.0 pips (consecutive: 6)
+2025-11-27 12:40:06,687 - INFO - Spread too wide: 36.0 pips (consecutive: 7)
